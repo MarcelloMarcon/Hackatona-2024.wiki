@@ -1,6 +1,7 @@
 Bem vindo à wiki do Tech Solidário!
 
 Como o programa funciona?:
+
 1º - O usuário entra no site e insere sua localização.
 
 2º - Após feita a escolha, aparecerá um mapa com os 4 abrigos mais próximos dele.
