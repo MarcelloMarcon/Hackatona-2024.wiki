@@ -1,5 +1,7 @@
 Bem vindo à wiki do Tech Solidário!
 
+![image](https://github.com/user-attachments/assets/c53faa28-685c-482c-99d4-264bf874822b)
+
 Como o programa funciona?:
 
 1º - O usuário entra no site e insere sua localização.
@@ -30,7 +32,7 @@ Ferramentas usadas:
 -Canva
 
 
--StableDiffusion para criação do logo (https://ai-pro.org/start-stable-diffusion/?keyword=stable%20diffusion&adid=699246874723&ppg=11&pmt=st&gad_source=1&gclid=EAIaIQobChMIsfT6x9CeiAMVf2FIAB1Q3wIpEAAYASAAEgLBAvD_BwE)
+-StableDiffusion para criação do logo
 
--Flaticon e Freepik para conseguir ícones (https://www.flaticon.com/br/buscar?word=higiene),
-(https://br.freepik.com/search?format=search&iconType=standard&last_filter=query&last_value=roupa&query=roupa&type=icon)
+-Flaticon e Freepik para conseguir ícones 
+
