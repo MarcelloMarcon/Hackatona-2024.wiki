@@ -1,4 +1,4 @@
-Bem vindo à wiki do Tech Solidário!
+**Bem vindo à wiki do Tech Solidário!**
 
 ![image](https://github.com/user-attachments/assets/c53faa28-685c-482c-99d4-264bf874822b)
 
