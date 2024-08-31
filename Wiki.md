@@ -1,8 +1,8 @@
-**Bem vindo à wiki do Tech Solidário!**
+# **Bem vindo à wiki do Tech Solidário!**
 
 ![image](https://github.com/user-attachments/assets/c53faa28-685c-482c-99d4-264bf874822b)
 
-Como o programa funciona?:
+## **Como o programa funciona?:**
 
 1º - O usuário entra no site e insere sua localização.
 
@@ -15,7 +15,7 @@ Quem é o público-alvo do projeto: Pessoas que querem ajudar durante, ou após,
 Momento de atuação da solução:
 Durante e depois do desastre.
 
-Ferramentas usadas:
+### ## **Ferramentas usadas:**
 
 -React
 
