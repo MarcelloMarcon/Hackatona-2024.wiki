@@ -8,7 +8,7 @@ Como o programa funciona?:
 
 2º - Após feita a escolha, aparecerá um mapa com os 4 abrigos mais próximos dele.
 
-3º - Ao clicar em um dos abrigos aparecerá os itens que precisam ser doados(COMIDA, ÁGUA, ROUPA, HIGIENE) e o ícone de voluntário.
+3º - Ao clicar em um dos abrigos aparecerá os itens que precisam ser doados(comida, água, roupa, produtos de higiene) e o ícone de voluntário.
 
 Quem é o público-alvo do projeto: Pessoas que querem ajudar durante, ou após, desastres, mas não sabem exatamente como.
 
