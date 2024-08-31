@@ -10,12 +10,14 @@
 
 3º - Ao clicar em um dos abrigos aparecerá os itens que precisam ser doados(comida, água, roupa, produtos de higiene) e o ícone de voluntário.
 
-Quem é o público-alvo do projeto: Pessoas que querem ajudar durante, ou após, desastres, mas não sabem exatamente como.
+## Quem é o público-alvo do projeto?
+
+Pessoas que querem ajudar durante, ou após, desastres, mas não sabem exatamente como.
 
 Momento de atuação da solução:
 Durante e depois do desastre.
 
-### ## **Ferramentas usadas:**
+## **Ferramentas usadas:**
 
 -React
 
